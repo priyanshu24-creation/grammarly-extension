@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Mini Grammar Checker",
+  "version": "1.0",
+  "action": { "default_popup": "popup.html" },
+  "host_permissions": ["https://api.languagetool.org/*"],
+  "icons": {
+    "50": "/images/icons8-grammar-50.png",
+    "100": "/images/icons8-grammar-100.png"
+  }
+}
